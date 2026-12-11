@@ -67,12 +67,6 @@
         * [快速上手](/ufile/tools/us3hadoop/quickaccess)
         * [常见问题](/ufile/tools/us3hadoop/questions)
         * [历史版本](/ufile/tools/us3hadoop/ReleaseNote)
-    * US3VMDS 索引加速工具（公测）
-        * [工具简介](/ufile/tools/us3vmds/introduction)
-        * [下载与环境准备](/ufile/tools/us3vmds/prepare)
-        * [快速上手](/ufile/tools/us3vmds/quickaccess)
-        * [性能数据与分析](/ufile/tools/us3vmds/testdata)
-        * [常见问题](/ufile/tools/us3vmds/questions)
     * US3Distcp 大数据备份工具（公测）
         * [工具简介](/ufile/tools/us3distcp/introduction)
         * [下载与安装](/ufile/tools/us3distcp/prepare)
